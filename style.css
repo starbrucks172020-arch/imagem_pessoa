@@ -1,0 +1,55 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: bisque;
+
+}
+
+.container {
+    width: 800px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 20px;
+}
+
+/* arrumando o tamanho da imagem */
+.imagem img {
+    width: 300px;
+    /* border-radius : 20px;*/
+
+
+}
+
+.menu {
+    list-style: nome;
+
+}
+
+.menu li {
+    display: inline-block;
+    margin: 0 15px;
+
+}
+
+.menu a {
+    text-decoration: none;
+    color: antiquewhite;
+
+}
+
+
+
+.botao a {
+    text-decoration: none;
+    color: aqua;
+    background-color: aliceblue;
+    border-radius: 10px;
+    text-decoration: none;
+    padding: 10px 20px;
+
+}
+
+.botao a:hover {
+    background-color: blue;
+
+
+}
